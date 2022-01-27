@@ -1,0 +1,22 @@
+Lets talk about magic of Digital Transformer
+This is multiuniversal processor which has 4 fluid and 4 item inputs and can output items and fluids.
+It's very slow, because it needs a computer attached to control it's efficiency.
+
+The idea is around keeping **Current Reactivity** value as close as possible to **Target Reactivity** values.
+
+**Current Reactivity** and **Target Reactivity** are hidden values and they are changing each 400 seconds and always in range of [0...20]
+And sometimes you'll be lucky and randomly set values can be very near each other. But who needs luck?
+
+You can use following OC methods:
+
+`getRecipeProgress()` - returns % of recipe progress
+
+`getRecipeEfficiency()` - returns Efficiency of recipe (this value as bigger as closest **Current Reactivity** and **Target Reactivity**)
+
+`adjustEfficiency(float step)` - positive/negative value to increase or decrease **Current Reactivity**
+
+Algorithm is simple.
+1. Keep an eye on recipe progression and Efficiency
+2. Adjust current reactivity
+3. ????
+4. PROFIT!
