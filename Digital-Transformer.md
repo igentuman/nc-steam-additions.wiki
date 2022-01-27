@@ -14,6 +14,7 @@ You can use following OC methods:
 `getRecipeEfficiency()` - returns Efficiency of recipe (this value as bigger as closest **Current Reactivity** and **Target Reactivity**)
 
 `adjustEfficiency(float step)` - positive/negative value to increase or decrease **Current Reactivity**
+Adjustmnents are not applying instantly. You need to wait.
 
 Algorithm is simple.
 1. Keep an eye on recipe progression and Efficiency
