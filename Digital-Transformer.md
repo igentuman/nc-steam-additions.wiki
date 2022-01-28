@@ -4,6 +4,12 @@ It's very slow, because it needs a computer attached to control it's efficiency.
 
 The idea is around keeping **Current Reactivity** value as close as possible to **Target Reactivity** values.
 
+Chart of Efficiency looks like that:
+
+![CHart](https://clip2net.com/clip/m0/3729a-clip-4kb.png?nocache=1)
+***
+So as you can see, if you adjust **Current Reactivity** very precisely, you will get even better Efficiency.
+
 **Current Reactivity** and **Target Reactivity** are hidden values and they are changing each 400 seconds and always in range of [0...20]
 And sometimes you'll be lucky and randomly set values can be very near each other. But who needs luck?
 
