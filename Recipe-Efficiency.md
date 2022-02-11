@@ -17,3 +17,5 @@ Efficiency has maximum cap and speed multiplier. Both values can be configured i
     I:efficiency_change_speed=100
 
 You can fully disable efficiency logic by setting **I:efficiency_cap** to 0.
+
+This functionality is not affecting [Digital Transformer Efficiency](../Digital-Transformer).
