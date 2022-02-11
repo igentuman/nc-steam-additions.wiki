@@ -20,4 +20,4 @@ You can fully disable efficiency logic by setting **I:efficiency_cap** to 0.
 
 If machine is standing (not operating) efficiency will slowly drop down.
 
-This functionality is not affecting [Digital Transformer Efficiency](../Digital-Transformer).
+This functionality is not affecting [Digital Transformer Efficiency](../wiki/Digital-Transformer).
