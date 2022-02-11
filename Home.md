@@ -2,6 +2,6 @@
 
 ## [Crafttweaker support](CraftTweaker-Support)
 
-## [Recipe Efficiency What is it?](Recipe-Efficiency)
+## [Recipe Efficiency. What it is?](Recipe-Efficiency)
 
 ## [Digital Transformer How-To](Digital-Transformer)
