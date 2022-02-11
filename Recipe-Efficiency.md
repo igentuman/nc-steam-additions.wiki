@@ -2,6 +2,8 @@ As you maybe noticed, some machines has Efficiency bar. What is it?
 
 Efficiency displays how fast machine operating.
 
+![GUI](https://user-images.githubusercontent.com/4759881/153651001-6a9e96b1-b9aa-4a6f-a065-405b4b68aaed.png)
+
 The idea of Efficiency means the longer machine runs, the faster recipe production speed.
 
 Imagine like if machine is accumulating steam pressure an bigger pressure making machine operate faster.
