@@ -28,3 +28,28 @@ Algorithm is simple.
 2. Adjust current reactivity
 3. ????
 4. PROFIT!
+
+Example script. Not the best, but will do the drill
+
+    require "component"
+    local transformer = component.digital_transformer
+    
+    local lastEfficiency = 0
+    local curEfficiency = 0
+    local adjustment = 1
+    local sleepTicks = 10
+    
+    while true do
+      sleepTicks=sleepTicks-1
+      if sleepTicks == 0 then
+          sleepTicks = 10
+          curEfficiency = transformer.getRecipeEfficiency()
+          if curEfficiency > 0 then
+            if lastEfficiency > curEfficiency then
+              adjustment = adjustment * (-1)
+            end
+            transformer.adjustEfficiency(adjustment)
+            lastEfficiency = curEfficiency
+          end
+      end
+    end
