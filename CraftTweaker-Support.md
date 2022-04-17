@@ -62,3 +62,12 @@
 `mods.ncsteamadditions.steam_fluid_transformer.removeRecipeWithOutput(IIngredient outputFluid)`
 
 `mods.ncsteamadditions.steam_fluid_transformer.removeRecipeWithInput(IIngredient inputFluid1, IIngredient inputFluid2, IIngredient inputFluid3, IIngredient inputFluid4)`
+
+# Heat Exchanger
+`mods.ncsteamadditions.heat_exchanger.addRecipe(IIngredient inputFluid1, IIngredient inputFluid2, IIngredient outputFluid1, IIngredient outputFluid2, @Optional double timeMultiplier)`
+
+`mods.ncsteamadditions.heat_exchanger.removeAllRecipes()`
+
+`mods.ncsteamadditions.heat_exchanger.removeRecipeWithOutput(IIngredient outputFluid1,IIngredient outputFluid2)`
+
+`mods.ncsteamadditions.heat_exchanger.removeRecipeWithInput(IIngredient inputFluid1, IIngredient inputFluid2)`
