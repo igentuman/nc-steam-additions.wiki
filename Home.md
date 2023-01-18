@@ -1,9 +1,9 @@
-## [Recipes Config for Steam Transformers](Transformers-Recipes)
+## [Recipes Config for Steam Transformers](wiki/Transformers-Recipes)
 
-## [Crafttweaker support](CraftTweaker-Support)
+## [Crafttweaker support](wiki/CraftTweaker-Support)
 
-## [Recipe Efficiency. What it is?](Recipe-Efficiency)
+## [Recipe Efficiency. What it is?](wiki/Recipe-Efficiency)
 
-## [Digital Transformer How-To](Digital-Transformer)
+## [Digital Transformer How-To](wiki/Digital-Transformer)
 
-## [Additional Stuff](Additional-Stuff)
+## [Additional Stuff](wiki/Additional-Stuff)
